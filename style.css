@@ -32,17 +32,6 @@ body {
   text-align: center;
   position: relative;
 }
-.demo-banner {
-  display: inline-block;
-  margin: 0 auto 30px;
-  padding: 8px 13px;
-  border-radius: 999px;
-  color: #815f00;
-  background: #fff5cc;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .075em;
-}
 .status-mark {
   width: 132px;
   height: 132px;
@@ -102,12 +91,12 @@ h1 {
   gap: 9px;
   border-radius: 999px;
   padding: 10px 17px;
-  background: #fff5cc;
-  color: #815f00;
-  font-size: 18px;
+  background: #dcf9e8;
+  color: #16834b;
+  font-size: 16px;
   white-space: nowrap;
 }
-.status-dot { width: 10px; height: 10px; border-radius: 50%; background: #c18d00; }
+.status-dot { width: 10px; height: 10px; flex: 0 0 auto; border-radius: 50%; background: #169b58; }
 .view-button, .dialog-ok {
   width: 100%;
   min-height: 66px;
@@ -174,7 +163,6 @@ h1 {
 @media (max-width: 560px) {
   .page-shell { padding: 18px 12px; }
   .verification-card { border-radius: 27px; padding: 32px 22px 38px; }
-  .demo-banner { margin-bottom: 26px; font-size: 9px; }
   .status-mark { width: 104px; height: 104px; margin-bottom: 34px; }
   .status-mark svg { width: 51px; height: 51px; }
   .organization { margin: 20px 0 43px; }
@@ -185,7 +173,7 @@ h1 {
     padding: 14px 0;
   }
   .detail-row dt, .detail-row dd { font-size: 15px; }
-  .status-pill { font-size: 14px; padding: 8px 11px; gap: 7px; }
+  .status-pill { font-size: 12px; padding: 8px 10px; gap: 7px; white-space: normal; }
   .status-dot { width: 8px; height: 8px; }
   .issuer-row { min-height: 90px; }
   .view-button { min-height: 58px; margin-top: 20px; font-size: 19px; }
