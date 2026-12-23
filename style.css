@@ -93,7 +93,8 @@ h1 {
   padding: 10px 17px;
   background: #dcf9e8;
   color: #16834b;
-  font-size: 16px;
+  font-size: 17px;
+  font-weight: 700;
   white-space: nowrap;
 }
 .status-dot { width: 10px; height: 10px; flex: 0 0 auto; border-radius: 50%; background: #169b58; }
@@ -127,6 +128,7 @@ h1 {
 }
 .card-footer p { margin: 0; }
 .card-footer p + p { margin-top: 4px; font-size: .82em; }
+.card-footer .demo-disclosure { margin-top: 12px; font-size: 12px; line-height: 1.45; color: #8b8b8b; }
 .document-dialog {
   width: min( calc(100% - 32px), 440px );
   border: 0;
