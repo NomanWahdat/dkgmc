@@ -111,7 +111,7 @@ h1 {
   cursor: pointer;
   transition: filter .15s ease, transform .15s ease;
 }
-.view-button { margin: 25px 0 0; }
+.view-button { margin: 25px 0 0; display: flex; align-items: center; justify-content: center; text-decoration: none; }
 .view-button:hover, .dialog-ok:hover { filter: brightness(.96); }
 .view-button:active, .dialog-ok:active { transform: scale(.99); }
 .view-button:focus-visible, .dialog-ok:focus-visible, .dialog-close:focus-visible {
